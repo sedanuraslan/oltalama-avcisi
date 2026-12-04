@@ -6,9 +6,7 @@ Oltalama Avcısı, bir teknoloji şirketinin güvenlik masasında gelen mesajlar
 
 ![Oltalama damgası](ekran-goruntuleri/2-oltalama-damgasi.png)
 
-## ⬇️ İndir
 
-**[En son sürümü indir (Releases)](../../releases/latest)**
 
 1. `OltalamaAvcisi.zip` dosyasını indirip açın.
 2. Uygulamayı **Uygulamalar** klasörüne sürükleyin.
@@ -16,9 +14,6 @@ Oltalama Avcısı, bir teknoloji şirketinin güvenlik masasında gelen mesajlar
 
 > Gereksinim: **macOS 15.5** veya üstü (Apple Silicon ve Intel)
 
-## 🎬 Fragman
-
-[▶️ Fragmanı izle](Oltalama%20Avcisi%20Fragman.mp4)
 
 ## 📖 Hikâye
 
